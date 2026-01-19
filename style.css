@@ -1,0 +1,16 @@
+body{ 
+    background-color: green;
+}
+div{
+    width: 636px;
+    height: 116px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+    margin: auto;
+}
+div{
+    width: 1000px;
+    height: 638px;
+    background-color: aquamarine;
+}
